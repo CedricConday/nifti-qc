@@ -19,7 +19,7 @@ from .checks import (
 )
 from .core import FileReport, Report, scan, scan_file
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "__version__",
